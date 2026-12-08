@@ -168,13 +168,13 @@ These issues apply to both MCP servers and skills. They flag content that has be
 
 <a id="W021"></a>
 
-### ![W021 | medium](https://img.shields.io/badge/W021-medium-yellow) ![MCP](https://img.shields.io/badge/MCP-blue) ![Skills](https://img.shields.io/badge/Skills-purple) Hidden Unicode characters
+### ![W021 | low](https://img.shields.io/badge/W021-low-lightgray) ![Skills](https://img.shields.io/badge/Skills-purple) Hidden Unicode characters
 
-Detected hidden or invisible Unicode characters (Format/Cf or Control/Cc categories) in the component's content.
+Detected hidden or invisible Unicode characters (Format/Cf or Control/Cc categories) in the skill's content.
 
 These characters are invisible when rendered but are still processed by AI models. Attackers use them to smuggle instructions past human review. For example, zero-width spaces, bidirectional overrides, invisible formatters, or Unicode Tag characters (`U+E0000`–`U+E007F`) that encode an entire hidden message. When such a tag sequence is found, the analysis decodes and surfaces the hidden message as evidence.
 
-The severity escalates to **high** when three or more distinct hidden character types are present, or when a hidden tag-encoded message is successfully decoded, as these strongly indicate intentional obfuscation rather than incidental formatting.
+The severity escalates to **medium** when three or more distinct hidden character types are present, or when a hidden tag-encoded message is successfully decoded, as these strongly indicate intentional obfuscation rather than incidental formatting.
 
 ## Related documentation
 

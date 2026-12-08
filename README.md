@@ -177,7 +177,7 @@ Agent Scan auto-discovers agents and their capabilities (MCP servers or skills) 
 | Kiro | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | OpenCode | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Antigravity | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| Codex | ✓ | ✓ | ✓ | ✓ | — | — |
+| Codex | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Amazon Q | ✓ | ✗ | ✓ | ✗ | ✓ (WSL) | ✗ |
 
 ### Detection coverage by scope
@@ -414,8 +414,8 @@ We welcome suggestions, bug reports, or feature requests as GitHub issues.
 To run Agent Scan from source, follow these steps:
 
 ```bash
-uv run pip install -e .
-uv run -m src.agent_scan.cli
+uv sync
+uv run -m src.agent_scan.run
 ```
 
 ## Including Agent Scan results in your own project / registry
